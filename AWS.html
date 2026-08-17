@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programa en AWS</title>
+  <style>
+    :root {
+      --primary: #1abc9c;
+      --secondary: #2c3e50;
+      --bg: #f9fafc;
+      --text: #333;
+      --accent: #ff6b6b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #16a085);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    .content {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .content img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .content h2 {
+      color: var(--secondary);
+      margin-bottom: 20px;
+      font-size: 1.8em;
+      border-left: 5px solid var(--primary);
+      padding-left: 10px;
+    }
+
+    .content p {
+      margin-bottom: 20px;
+      font-size: 1.1em;
+      text-align: justify;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: white;
+      padding: 14px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent);
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9em;
+      letter-spacing: 1px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Programa en AWS</h1>
+    <p>2/Marzo/2025 - 5/Mayo/2025</p>
+  </header>
+
+  <section class="content">
+    <img src="AWS.PNG" alt="Proyecto AWS">
+    <h2>Sobre el proyecto</h2>
+<p>
+  Este proyecto comenzó con el desarrollo de una aplicación sencilla utilizando 
+  <strong>HTML y CSS</strong> para la interfaz y <strong>JavaScript</strong> en el backend, 
+  con almacenamiento en un archivo <strong>JSON</strong>.
+</p>
+
+<p>
+  Posteriormente, desplegué la aplicación en una instancia 
+  <strong>EC2 de Amazon Web Services (AWS)</strong>, configurada con medidas de seguridad 
+  mediante <strong>VPC</strong> y permisos gestionados en <strong>IAM</strong>, garantizando 
+  que solo usuarios autorizados pudieran realizar cambios en la instancia.
+</p>
+
+<p>
+  Para asegurar la integridad de la información, implementé un sistema de respaldo automático 
+  de los archivos JSON, ejecutado diariamente mediante <strong>Windows Task Scheduler</strong> 
+  dentro de la instancia. Además, configuré el acceso público a través de la dirección IP de la 
+  instancia, permitiendo que el programa pudiera ser utilizado de manera remota con seguridad 
+  y control de permisos.
+</p>
+
+<p>
+  Cabe destacar que la instancia fue habilitada de manera 
+  <strong>temporal como entorno de práctica en AWS</strong>, lo que me permitió adquirir 
+  experiencia real en despliegue, configuración de seguridad y administración de recursos en la nube. 
+  Actualmente, el acceso a la instancia está cerrado, pero el <strong>código fuente del proyecto</strong> 
+  se encuentra disponible en mi repositorio de GitHub, donde se puede revisar la implementación completa.
+</p>
+
+
+    <a href="https://github.com/GenaroMend2004/Tienda-Practica-" target="_blank" class="btn">Ver mi proyecto</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Genaro Mendoza Llamas | Ingeniería Informática</p>
+  </footer>
+
+</body>
+</html>

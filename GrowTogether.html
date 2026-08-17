@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyecto de flutter</title>
+  <style>
+    :root {
+      --primary: #1abc9c;
+      --secondary: #2c3e50;
+      --bg: #f9fafc;
+      --text: #333;
+      --accent: #ff6b6b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), #16a085);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      opacity: 0.9;
+    }
+
+    .content {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .content img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .content h2 {
+      color: var(--secondary);
+      margin-bottom: 20px;
+      font-size: 1.8em;
+      border-left: 5px solid var(--primary);
+      padding-left: 10px;
+    }
+
+    .content p {
+      margin-bottom: 20px;
+      font-size: 1.1em;
+      text-align: justify;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: white;
+      padding: 14px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: var(--accent);
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9em;
+      letter-spacing: 1px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>App de Flutter</h1>
+    <p>6/Octubre/2024 - 6/Mayo/2025</p>
+  </header>
+
+  <section class="content">
+    <img src="growto.PNG" alt="App de Flutter">
+    <h2>Sobre el proyecto</h2>
+<p>
+  Este proyecto fue desarrollado en colaboración con otros dos compañeros a lo largo de 
+  <strong>7 meses</strong>, como parte de un trabajo académico enfocado en el diseño y 
+  construcción de una aplicación móvil con <strong>Flutter</strong>.
+</p>
+
+<p>
+  El principal objetivo fue implementar correctamente la <strong>base de datos en Firebase</strong>, 
+  donde se alojaban tanto los registros de usuarios como las publicaciones, utilizando un 
+  esquema de <strong>bases de datos no relacionales</strong> para garantizar flexibilidad 
+  y escalabilidad en el manejo de la información.
+</p>
+
+<p>
+  Además, hicimos uso de <strong>Firebase Storage</strong> para el almacenamiento de imágenes, 
+  lo que permitió complementar las publicaciones con contenido visual y mejorar la experiencia 
+  del usuario dentro de la aplicación.
+</p>
+
+<p>
+  A lo largo del desarrollo, prestamos especial atención al diseño de la interfaz, buscando 
+  que fuera <strong>limpia, intuitiva y fácil de entender</strong>. El objetivo fue que la 
+  aplicación no solo cumpliera con los requisitos técnicos, sino que también ofreciera una 
+  experiencia agradable y accesible para cualquier usuario.
+</p>
+
+
+
+    <a href="https://github.com/GenaroMend2004/GrowTogether" target="_blank" class="btn">Ver mi proyecto</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Genaro Mendoza Llamas | Ingeniería Informática</p>
+  </footer>
+
+</body>
+</html>
