@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio GenaroMendoza</title>
+  <style>
+    :root {
+      --primary: #1abc9c;
+      --secondary: #2c3e50;
+      --accent: #34495e;
+      --bg: #f4f4f9;
+      --text: #333;
+      --card-bg: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary), #16a085);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+    }
+
+    .content {
+      padding: 40px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background-color: var(--card-bg);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      margin-bottom: 30px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .aboutme {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .aboutme img {
+      width: 300px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .aboutmetext {
+      flex: 1;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .skill-item {
+      background: var(--card-bg);
+      border-radius: 8px;
+      padding: 15px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .skill-item:hover {
+      transform: scale(1.05);
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      background-color: #16a085;
+    }
+
+    .contact {
+      background-color: var(--card-bg);
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 25px;
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: var(--secondary);
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      margin: 8px 0;
+    }
+
+    .contact a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: var(--secondary);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Genaro Mendoza Llamas</h1>
+    <p>Estudiante de Ingeniería Informática</p>
+    <a href="CV_GenaroMendoza(2).pdf_2026_8_10.pdf" class="btn" download>📄 Descargar CV</a>
+  </section>
+
+  <section class="content">
+    <div class="card">
+      <h2>Sobre mí</h2>
+      <div class="aboutme">
+        <img src="WhatsApp Image 2026-08-10 at 1.59.47 PM (2).jpeg" alt="Foto de Genaro">
+        <div class="aboutmetext">
+<h3>
+  Soy estudiante de <strong>Ingeniería Informática</strong> con conocimiento en 
+  <strong>desarrollo web</strong>, <strong>gestión de bases de datos</strong> y 
+  <strong>análisis de información</strong>.  
+</h3>
+
+<h3>
+  Me apasiona transformar datos en conocimiento mediante la creación de 
+  <strong>dashboards interactivos en Power BI</strong> y el diseño de 
+  <strong>soluciones tecnológicas en la nube</strong>.  
+</h3>
+
+<h3>
+  Además, cuento con conocimientos en el uso de 
+  <strong>Amazon Web Services (AWS)</strong>, manejo de 
+  <strong>JavaScript para backend</strong> y experiencia en proyectos académicos 
+  aplicando <strong>bases de datos SQL</strong>.  
+</h3>
+
+<h3>
+  Mi objetivo es aplicar estas habilidades en proyectos que impulsen la innovación, 
+  optimicen procesos y generen valor real para las personas y las organizaciones.  
+</h3>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Habilidades</h2>
+      <div class="skills">
+        <div class="skill-item">Bases de datos (SQL, NoSQL)</div>
+        <div class="skill-item">Programación web (JavaScript, C#, Go)</div>
+        <div class="skill-item">Análisis y minería de datos en Python</div>
+        <div class="skill-item">Visualización con Power BI</div>
+        <div class="skill-item">Amazon Web Services (AWS)</div>
+        <div class="skill-item">Desarrollo de dashboards interactivos</div>
+      </div>
+    </div>
+
+<h1>Proyectos</h1>
+<div class="projects">
+  <div class="card project-card">
+    <img src="aa.PNG" alt="Proyecto Dataton">
+    <h2>Datatón 2026</h2>
+    <p>Participé en el concurso de análisis de datos en la categoría de dinámica poblacional, desarrollando un dashboard interactivo en Power BI con datos del INEGI.</p>
+    <a href="Dataton2026.html" class="btn">🔗 Ver más</a>
+  </div>
+  
+  <div class="card project-card">
+    <img src="AWS.PNG" alt="Proyecto AWS">
+    <h2>Aplicación Web en AWS</h2>
+    <p>Diseñé y desplegué una aplicación web con HTML y JavaScript en Amazon Web Services, con integración a base de datos NoSQL y sistema de respaldo automático.</p>
+    <a href="AWS.html" class="btn">🔗 Ver más</a>
+  </div>
+  
+  <div class="card project-card">
+    <img src="clustering.PNG" alt="Proyecto en Power BI">
+    <h2>Proyecto en Power BI y Python</h2>
+    <p>Hice un dashboard interactivo en Power BI en donde hice medidas para el análisis de datos. También se realizó limpieza de los datos y se crearon clusters para la minería de datos en Google Colab usando la librería Pandas en Python.</p>
+    <a href="PowerBIyPython.html" class="btn">🔗 Ver más</a>
+  </div>
+  
+    <div class="card project-card">
+    <img src="growto.PNG" alt="Proyecto en Flutter">
+    <h2>Proyecto en Flutter</h2>
+    <p>
+  Formé parte de un equipo académico en el desarrollo de una aplicación móvil con Flutter, integrada con una base de datos en Firebase.  
+</p>
+
+    <a href="GrowTogether.html" class="btn">🔗 Ver más</a>
+  </div>
+</div>
+
+
+    <div class="contact">
+      <h2>Contacto</h2>
+      <p>📧 Correo: <a href="mailto:genaro.mendoza.llamas@gmail.com">genaro.mendoza.llamas@gmail.com</a></p>
+      <p>📱 Teléfono: <a href="tel:+526626028224">+526626028224</a></p>
+      <p>🌐 LinkedIn: <a href="https://www.linkedin.com/in/genaro-mendoza-591306411" target="_blank">linkedin.com/in/genaro-mendoza</a></p>
+      <p>💻 GitHub: <a href="https://github.com/GenaroMend2004" target="_blank">GenaroMend2004</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Genaro Mendoza Llamas | Ingeniería Informática</p>
+  </footer>
+</body>
+</html>
